@@ -2,7 +2,7 @@
   "source": "Statistisches Bundesamt (Destatis), GENESIS-Online",
   "table": "61111-0002",
   "basis": "2020=100",
-  "retrievedAt": "2026-12-20T20:22:37.222526+00:00",
+  "retrievedAt": "2026-12-20T20:45:37.591677+00:00",
   "latestMonth": "2026-11",
   "latestValue": 125.9,
   "vpi": {
